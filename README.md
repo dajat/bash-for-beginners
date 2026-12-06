@@ -2,38 +2,38 @@
 
 ## Overview
 
-These Microsoft Developer YouTube series is designed to help get you up to speed on Bash.  
+This Microsoft Developer video series introduces Bash fundamentals.
 
-These three series on Channel 9 and YouTube are designed to help get you up to speed on Bash. Bash is considered a universal language when it comes to cloud computing and programming. Many languages support Bash commands to pass data and information and when it comes to the Cloud, all platforms support using it to interact with your environment. 
+The Channel 9 and YouTube resources introduce Bash fundamentals. Bash is considered a universal language when it comes to cloud computing and programming. Many languages support Bash commands to pass data and information and when it comes to the Cloud, all platforms support using it to interact with your environment.
 
-Even though we won't cover everything there is to know about this language in this course, we want to make sure we give you the foundation on scripting in Bash. At the end of the course, you'll be able to create your own scripts and automate tasks with the help of Bash. 
+Even though we won't cover everything there is to know about this language in this course, we want to make sure we give you the foundation on scripting in Bash. At the end of the course, you'll be able to create your own scripts and automate tasks with the help of Bash.
 
 ### What you'll learn
 
-- What is a terminal 
-- Setting up our environment 
-- Getting help 
-- Navigating the Bash terminal 
-- Listing content 
-- Finding files 
-- Working with directories and files 
-- Viewing files  
-- Environment variables 
-- Redirection and Pipelines 
-- Modifying File permissions 
-- What is a Bash script? 
-- What are variables in Bash? 
-- What are Conditional Statements in Bash? 
-- What Are Case Statements In Bash? 
-- What are Functions in Bash? 
-- What are Loops in Bash? 
-- How to write a Bash Script 
+- What is a terminal
+- Setting up our environment
+- Getting help
+- Navigating the Bash terminal
+- Listing content
+- Finding files
+- Working with directories and files
+- Viewing files
+- Environment variables
+- Redirection and Pipelines
+- Modifying File permissions
+- What is a Bash script?
+- What are variables in Bash?
+- What are Conditional Statements in Bash?
+- What Are Case Statements In Bash?
+- What are Functions in Bash?
+- What are Loops in Bash?
+- How to write a Bash Script
 
 ## Prerequisites
 
 - [GitHub account](https://github.com/join)
 - [Azure account](https://azure.microsoft.com/free/) Azure is only used in the last video. We will be deploying a resource group.
-- [GitHub codespaces](https://github.blog/changelog/2022-11-09-codespaces-for-free-and-pro-accounts/) Included in your GitHub account. 
+- [GitHub codespaces](https://github.blog/changelog/2022-11-09-codespaces-for-free-and-pro-accounts/) Included in your GitHub account.
 
 ## Resources
 
@@ -47,7 +47,6 @@ As the goal of these courses is to help get you up to speed on Bash. The next st
 ## Contributing
 
 This project welcomes contributions and suggestions.  Most contributions require you to agree to a Contributor License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your contribution. For details, visit https://cla.opensource.microsoft.com.
-
 
 When you submit a pull request, a CLA bot will automatically determine whether you need to provide a CLA and decorate the PR appropriately (e.g., status check, comment). Simply follow the instructions provided by the bot. You will only need to do this once across all repos using our CLA.
 
